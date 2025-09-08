@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FORM</title>
+    <style type="text/css">
+        body {
+            background-color: #fcede2;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+        }
+
+        .label {
+            color: rgb(210, 78, 78);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman';
+            font-weight: bold;
+        }
+
+        .input {
+            background-color: aliceblue;
+            border: 1px solid grey;
+            padding: 4px;
+            border-radius: 4px;
+            font-family: Georgia, 'Times New Roman', Times, serif
+        }
+
+        .tombol-daftar {
+            background-color: green;
+            color: white;
+            padding: 6px 12px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .tombol-reset {
+            background-color: crimson;
+            color: white;
+            padding: 6px 12px;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table border="1" cellspacing="0" width="100%" style="background-color:tan">
+        <tr>
+            <td align="center">
+                <h1>Form Pendaftaran</h1>
+            </td>
+        </tr>
+    </table>
+
+    <form action="" method="post">
+
+        <fieldset style="background-color:beige" ;>
+            <legend><b>Akun</b></legend>
+            <label for="uname" class="label">Username:</label>
+            <input type="text" id="uname" name="username" class="input" placeholder="input username"> <br><br>
+
+            <label for="pass" class="label">Password:</label>
+            <input type="password" id="pass" name="password" class="input" placeholder="minimal 8 karakter"> <br><br>
+
+            <label for="confpass" class="label">Konfirmasi Password:</label>
+            <input type="password" id="confpass" name="conf_password" class="input" placeholder="ulangi password">
+        </fieldset>
+
+        <fieldset style="background-color:beige">
+            <legend><b>Biodata</b></legend>
+            <label for="nama" class="label">Nama:</label>
+            <input type="text" id="nama" name="nama" class="input" placeholder="isi nama lengkap"> <br><br>
+
+            <label for="tgl" class="label">Tanggal Lahir:</label>
+            <input type="date" id="tgl" name="tgl_lahir" class="input"> <br><br>
+
+            <span class="label">Jenis Kelamin:</span> <br>
+            <input type="radio" id="pria" name="jk" value="pria">
+            <label for="pria">Pria</label><br>
+            <input type="radio" id="wanita" name="jk" value="wanita">
+            <label for="wanita">Wanita</label> <br><br>
+
+            <span class="label">Hobi:</span> <br>
+            <input type="checkbox" id="hobi1" name="hobi" value="membaca">
+            <label for="hobi1">Membaca</label><br>
+            <input type="checkbox" id="hobi2" name="hobi" value="menonton">
+            <label for="hobi2">Menonton</label><br>
+            <input type="checkbox" id="hobi3" name="hobi" value="menyanyi">
+            <label for="hobi3">Menyanyi</label> <br><br>
+
+            <label for="jurusan" class="label">Jurusan:</label>
+            <select name="jurusan" id="jurusan" class="input">
+                <option value="ti">Teknologi Informasi</option>
+                <option value="si">Sistem Informasi</option>
+                <option value="ik">Ilmu Komputer</option>
+            </select>
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Daftar" class="tombol-daftar">
+        <input type="reset" value="Reset" class="tombol-reset">
+    </form>
+</body>
+
+</html>
